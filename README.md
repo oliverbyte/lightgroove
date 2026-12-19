@@ -370,3 +370,6 @@ For development setup, architecture details, and contribution guidelines, see [D
 
 Join our community on [GitHub Discussions](https://github.com/oliverbyte/lightgroove/discussions) to ask questions, share your setups, and connect with other users!
 
+## License
+
+Licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
